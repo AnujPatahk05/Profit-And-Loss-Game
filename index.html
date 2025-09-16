@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profit and Loss</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <div class="upper-body">
+            <div class="game-window">
+                <div class="game-info">
+                    <h1>Profit & Loss</h1>
+                    <h2>(Collect Profit Boxes)</h2>
+                    <p>There are 3 types of boxes with some values: <br>
+                        <ol>
+                            <li><b>Profit</b> boxes(values:1 to 20)</li>
+                            <li><b>Loss</b> boxes(values:-1 to -10)</li>
+                            <li><b>Danger</b> boxes</li>
+                        </ol> <br>
+                        20 profit : 1 bonus <br>
+                        20 Loss   : game over <br>
+                        Danger box: game over <br>
+                        <br>
+                        <b>Use left and right key to move player</b>
+                    </p>
+                </div>
+            </div>
+            <div class="light-demo">
+                <h1 id="profit">P</h1>
+                <h2 id="and">&</h2>
+                <h1 id="loss">L</h1>
+            </div>
+        </div>
+        <div class="info-tag">
+            <h1 id="bonus">Bonus:0</h1>
+            <button id="start-reset-btn">Start</button>
+            <h2 id="profit-value">Profit:0</h2>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>

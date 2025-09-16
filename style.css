@@ -1,0 +1,158 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.container{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: url("image.png");
+    background-size: 110vw 100vh;
+    background-repeat: no-repeat;
+}
+
+.upper-body{
+    display: flex;
+    justify-content: center;
+}
+
+.game-window{
+    height: 82vmin;
+    width: 70vmin;
+    background-image: linear-gradient(#001c55,#3f37c9);
+    border: 0.5vmin solid white;
+    border-top-left-radius: 2.5vmin;
+    border-bottom-left-radius: 2.5vmin;
+}
+
+.game-info{
+    /* background-color: #2b2d42; */
+    color: #fff;
+    height: 82vmin;
+    width: 70vmin;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 3.25vmin;
+    border-top-left-radius: 2.5vmin;
+    border-bottom-left-radius: 2.5vmin;
+}
+
+.grid{
+    display: grid;
+    grid-template-rows: repeat(12,1fr);
+    grid-template-columns: repeat(12,1fr);
+}
+
+.light-demo{
+    height: 82vmin;
+    width: 8vmin;
+    background-color:#212529    ;
+    border: 0.5vmin solid white;
+    border-left: none;
+    border-top-right-radius: 2.5vmin;
+    border-bottom-right-radius: 2.5vmin;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    /* opacity: 0.60; */
+}
+
+#profit,#loss,#and{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#profit,#loss{
+    height: 35%;
+    width: 100%;
+    font-size: 10vmin ;
+}
+
+#profit{
+    color: #00C853;
+}
+
+#loss{
+    color: #ff0000;
+}
+
+#and{
+    color: white;
+    height: 30%;
+    font-size: 7vmin;
+}
+
+.info-tag{
+    margin-top: 1.5vmin;
+    height: 8vmin;
+    width: 78vmin;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #212529;
+    border: 0.4vmin solid white;
+    color: white;
+    border-radius: 2vmin;
+}
+
+#bonus,#profit-value,#start-reset-btn {
+    font-size: 3.5vmin;
+}
+
+#start-reset-btn{
+    color: #14213d;
+    background-color: #fca311;
+    padding: 1vmin 1.8vmin;
+    border: none;
+    border-radius: 2vmin;
+    transition: transform 0.2s linear;
+}
+
+#start-reset-btn:hover{
+    transform: scale(1.05);
+}
+
+.player{
+    background:linear-gradient(#fcf300, #ffd60a);
+    border-bottom-left-radius: 2.5vmin ;
+    border-bottom-right-radius: 2.5vmin;
+    border: 0.3vmin solid black;
+}
+
+
+.profit-box,.loss-box,.danger-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profit-box,.loss-box{
+    font-size: 3vmin;
+}
+
+.profit-box{
+    background:linear-gradient(#55a630,#bfd200);
+    border: 0.25vmin solid black;
+    border-radius: 1.5vmin;
+    box-shadow: 1vmin 1vmin 5vmin black;
+}
+
+.loss-box{
+    background:linear-gradient(#d00000,#dc2f02);
+    border: 0.35vmin solid #370617;
+    border-radius: 2vmin;
+}
+
+.danger-box{
+    background:linear-gradient(#000,#14213d);
+    border-radius: 50%;
+    border: 0.1vmin solid white;
+    padding: auto;
+}
